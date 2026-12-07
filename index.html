@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Palma Contigo - Versión 2</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <a class="skip-link" href="#pantalla1">Saltar al contenido</a>
+    <header class="header">
+        <div class="brand">
+            <h2>RP Contigo</h2>
+            <span>Clínica Ricardo Palma · Experiencia digital de salud</span>
+        </div>
+        <nav class="nav" aria-label="Navegación entre interfaces">
+            <a href="#pantalla1" data-screen="1">1. Con síntomas</a><a href="#pantalla2" data-screen="2">2. Compara costos</a><a href="#pantalla3" data-screen="3">3. En seguimiento</a>
+            <a href="#paleta" data-screen="paleta">Paleta</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Ricardo Palma Contigo</h1>
+            <p>Prototipo funcional de tres interfaces, una por segmento del público objetivo. Usa el menú superior para navegar entre ellas.
+            Las tarjetas marcadas con <span class="ai-tag">IA</span> son <strong>simulaciones</strong> de la funcionalidad de inteligencia artificial.</p>
+        </div>
+    </main>
+
+    <!--Pantalla 1: Paciente con síntomas-->
+    <section class="screen-section" id="pantalla1" data-index="1">
+        <div class="section-title">
+            <h2>Pantalla 1</h2>
+            <p>Segmento del público objetivo: <strong>Paciente con síntomas</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><button class="back-btn" data-action="prev" aria-label="Volver a la pantalla anterior">←</button><div class="app-title"><h2>¿Qué sientes?</h2><span>Orientador de síntomas</span></div><div class="app-actions"><button class="icon-btn" data-action="help" aria-label="?">?</button></div></div><div class="field"><label for="in250">Cuéntanos tu molestia</label><input id="in250" type="text" placeholder="Ej.: me duele el pecho al caminar"><small class="field-error hidden"></small></div><div class="chips"><button class="chip">Dolor de cabeza</button><button class="chip">Fiebre</button><button class="chip">Tos</button><button class="chip active">Dolor de pecho</button><button class="chip">Mareos</button></div><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>Orientación con IA</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="Por lo que describes, te sugerimos Cardiología. Si el dolor es fuerte o te falta el aire, acude a Emergencia.">Por lo que describes, te sugerimos Cardiología. Si el dolor es fuerte o te falta el aire, acude a Emergencia.</p><div class="btn-row"><button class="primary-btn small" data-action="reserve">Ver cardiólogos</button><button class="outline-btn small" data-action="emergency">Es urgente</button></div></aside><article class="card"><div class="card-head"><h4>Cardiología</h4><span class="badge">Sugerido</span></div><p>Primer horario: hoy 4:00 pm</p><p>Dr. Salas · Sede Surco</p></article><div class="btn-row"><button class="danger-btn" data-action="emergency">Llamar a Emergencia</button></div>
+                </div>
+                
+                <nav class="bottom-nav" aria-label="Menú de la app"><button class="active" data-action="info"><span class="dot"></span>Inicio</button><button class="" data-action="info"><span class="dot"></span>Reservar</button><button class="" data-action="info"><span class="dot"></span>Mis citas</button><button class="" data-action="info"><span class="dot"></span>Perfil</button></nav>
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Campo de texto arriba para escribir con sus palabras, chips de síntomas frecuentes, la respuesta de la IA destacada al centro, el resultado y el botón de emergencia abajo.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Modelo mental del usuario (busca por lo que siente), comprensible (sin términos médicos), ley de Hick (5 síntomas frecuentes), figura y fondo (urgencia destacada).</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>Orientador de síntomas con IA: interpreta el lenguaje natural y sugiere la especialidad. Si detecta signos de alarma, muestra la opción de emergencia.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--Pantalla 2: Paciente que compara costos-->
+    <section class="screen-section" id="pantalla2" data-index="2">
+        <div class="section-title">
+            <h2>Pantalla 2</h2>
+            <p>Segmento del público objetivo: <strong>Paciente que compara costos</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><button class="back-btn" data-action="prev" aria-label="Volver a la pantalla anterior">←</button><div class="app-title"><h2>Comparar médicos</h2><span>Dermatología</span></div><div class="app-actions"><button class="icon-btn" data-action="filters" aria-label="Filtros">Filtros</button></div></div><div class="chips"><button class="chip active">Mi seguro: Pacífico</button><button class="chip">Hasta S/ 60</button><button class="chip">Cerca</button></div><table class="compare"><thead><tr><th>Médico</th><th>Pagas</th><th>Cubre</th><th>Distancia</th></tr></thead><tbody><tr class="best"><td>Dra. Vega</td><td>S/ 25</td><td>Sí</td><td>10 min</td></tr><tr class=""><td>Dr. Rojas</td><td>S/ 40</td><td>Sí</td><td>25 min</td></tr><tr class=""><td>Dr. Mena</td><td>S/ 120</td><td>No</td><td>8 min</td></tr></tbody></table><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>Mejor opción para ti</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="La Dra. Vega tiene el menor costo con tu seguro y está a 10 minutos de tu casa.">La Dra. Vega tiene el menor costo con tu seguro y está a 10 minutos de tu casa.</p><div class="btn-row"><button class="primary-btn small" data-action="reserve">Reservar con ella</button><button class="outline-btn small" data-action="info">Ver detalle</button></div></aside><p class="screen-text">El precio incluye consulta. Copago: lo que pagas tú; el seguro cubre el resto.</p><div class="btn-row"><button class="primary-btn" data-action="next">Continuar</button></div>
+                </div>
+                
+                <nav class="bottom-nav" aria-label="Menú de la app"><button class="" data-action="info"><span class="dot"></span>Inicio</button><button class="active" data-action="info"><span class="dot"></span>Reservar</button><button class="" data-action="info"><span class="dot"></span>Mis citas</button><button class="" data-action="info"><span class="dot"></span>Perfil</button></nav>
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Filtros arriba, la tabla comparativa como elemento principal al centro, la recomendación de la IA debajo y el botón de continuar al final.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Sistema de búsqueda con filtros, eficiencia (compara 3 médicos en una vista), ley de Miller (solo 4 datos), espacio en blanco y lenguaje comprensible.</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>Recomendador con IA que analiza costo, cobertura y distancia y destaca la mejor opción con una explicación breve.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--Pantalla 3: Paciente en seguimiento-->
+    <section class="screen-section" id="pantalla3" data-index="3">
+        <div class="section-title">
+            <h2>Pantalla 3</h2>
+            <p>Segmento del público objetivo: <strong>Paciente en seguimiento</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><button class="back-btn" data-action="prev" aria-label="Volver a la pantalla anterior">←</button><div class="app-title"><h2>Mis indicaciones</h2><span>Después de tu cita del 02/12</span></div><div class="app-actions"><button class="icon-btn" data-action="speak" aria-label="Audio">Audio</button></div></div><article class="card"><div class="card-head"><h4>Mañana · 8:00 am</h4><span class="badge">Hecho</span></div><p>Losartán 50 mg · 1 pastilla</p><p>Después del desayuno</p></article><article class="card"><div class="card-head"><h4>Noche · 8:00 pm</h4></div><p>Losartán 50 mg · 1 pastilla</p><p>Después de cenar</p></article><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>Resumen en palabras simples</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="Toma 1 pastilla en la mañana y 1 en la noche. Evita la sal. Tu próximo control es en 30 días.">Toma 1 pastilla en la mañana y 1 en la noche. Evita la sal. Tu próximo control es en 30 días.</p><div class="btn-row"><button class="primary-btn small" data-action="speak">Escuchar</button><button class="outline-btn small" data-action="share">Compartir</button></div></aside><div class="btn-row"><button class="accent-btn" data-action="reserve">Reservar mi control (1 toque)</button></div>
+                </div>
+                
+                <nav class="bottom-nav" aria-label="Menú de la app"><button class="" data-action="info"><span class="dot"></span>Inicio</button><button class="" data-action="info"><span class="dot"></span>Reservar</button><button class="active" data-action="info"><span class="dot"></span>Mis citas</button><button class="" data-action="info"><span class="dot"></span>Perfil</button></nav>
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Indicaciones ordenadas por momento del día (línea de tiempo), el resumen de la IA debajo y el botón para reservar el control al final.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Organización cronológica, eficiencia (reserva en 1 toque), perceptible (audio), experiencia comparable (la versión compartida es igual a la de la app).</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>La IA resume las indicaciones médicas en lenguaje simple, las lee en voz alta y permite compartir una versión oficial actualizada.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!--Sección Paleta-->
+    <section class="section paleta" id="paleta">
+        <div class="section-title">
+            <h2>Paleta de colores 60-30-10</h2>
+            <p>Colores aplicados de forma consistente en las tres interfaces</p>
+        </div>
+        <div class="cards">
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#F2F3F5"></div>
+                <h3>60 % · Gris perla</h3>
+                <p>Fondo neutro y descansado que no compite con el contenido; ideal para alguien con malestar o que lee comparaciones.</p>
+            </article>
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#127C7C"></div>
+                <h3>30 % · Verde azulado</h3>
+                <p>Encabezado, menú, botones y tablas. Une la calma del azul con la salud del verde y genera tranquilidad.</p>
+            </article>
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#FF8A65"></div>
+                <h3>10 % · Naranja coral</h3>
+                <p>Asistente IA, recomendaciones y llamados a la acción. Llama la atención sin alarmar, a diferencia del rojo.</p>
+            </article>
+        </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2026 - Ricardo Palma Contigo · IHC y Tecnologías Móviles</p>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
